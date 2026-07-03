@@ -14,6 +14,8 @@ UPDATE 5 -- hosted on Vercel for frontend CDN and Railway for backend. Added thi
 
 UPDATE 6 -- Implemented rate limiting, input sanitation, session and secrets management, dependency scanning & Vulnerability Patching. audit logging and security headers.
 
+<img width="715" height="667" alt="image" src="https://github.com/user-attachments/assets/6d51be9b-fb8c-4108-a0d5-f435fa915594" />
+
 
 ## Project Structure
 
